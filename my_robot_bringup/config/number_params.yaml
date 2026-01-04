@@ -1,0 +1,9 @@
+/number_pub1:
+  ros__parameters:
+    number: 10
+    publish_period: 0.8
+    
+/number_pub2:
+  ros__parameters:
+    number: 4
+    publish_period: 2.0

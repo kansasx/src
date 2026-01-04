@@ -1,0 +1,28 @@
+/first/turtlesim:
+  ros__parameters:
+    background_b: 0
+    background_g: 225
+    background_r: 0
+   
+/first/turtle_controller:
+  ros__parameters:
+    colour_1: [0, 0, 0]
+    colour_2:  [255, 225, 255]
+    turtle_velocity: 1.5
+    
+
+
+/second/turtlesim:
+  ros__parameters:
+    background_b: 0
+    background_g: 0
+    background_r: 225
+
+/second/turtle_controller:
+  ros__parameters:
+    colour_1: [225, 225, 225]
+    colour_2:  [0, 0, 0]
+    turtle_velocity: 0.5
+
+
+
